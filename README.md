@@ -190,21 +190,21 @@ Supervisor + ML Sub-Agents (`Classification`, `Regression`, `Clustering`, `TimeS
 <!-- YOUTUBE-FEED:START -->
 <table><tr>
 <td width="33%" align="center" valign="top">
-  <a href="https://www.youtube.com/watch?v=Hl-kl_dAbCY">
-    <img src="https://i.ytimg.com/vi/Hl-kl_dAbCY/mqdefault.jpg" width="260" alt="Your Score – Predictive Classifiers &amp; Algorithmic Reality (Official Electronic Dance Music (EDM))" /><br/>
-    <sub><b>Your Score – Predictive Classifiers &amp; Algorithmic Reality (Official Electronic Dance Music (EDM))</b><br/>2026-10-30</sub>
+  <a href="https://www.youtube.com/watch?v=MkZYFHOcVLc">
+    <img src="https://i.ytimg.com/vi/MkZYFHOcVLc/mqdefault.jpg" width="260" alt="Ninety-Eight Years of Being Right – Harold Jeffreys &amp; Objective Bayesianism (Official Pop / EDM)" /><br/>
+    <sub><b>Ninety-Eight Years of Being Right – Harold Jeffreys &amp; Objective Bayesianism (Official Pop / EDM)</b><br/>2026-11-30</sub>
   </a>
 </td>
 <td width="33%" align="center" valign="top">
-  <a href="https://www.youtube.com/watch?v=ZPIPP1_OR-A">
-    <img src="https://i.ytimg.com/vi/ZPIPP1_OR-A/mqdefault.jpg" width="260" alt="Fisher&#x27;s Son-in-Law – George Box &amp; Response Surface Methodology (Official Heartland Rock)" /><br/>
-    <sub><b>Fisher&#x27;s Son-in-Law – George Box &amp; Response Surface Methodology (Official Heartland Rock)</b><br/>2026-10-30</sub>
+  <a href="https://www.youtube.com/watch?v=lWm3rBysDyc">
+    <img src="https://i.ytimg.com/vi/lWm3rBysDyc/mqdefault.jpg" width="260" alt="What the Minister Didn&#x27;t Publish – Thomas Bayes &amp; Prior-Posterior Updating (Official R&amp;B / EDM)" /><br/>
+    <sub><b>What the Minister Didn&#x27;t Publish – Thomas Bayes &amp; Prior-Posterior Updating (Official R&amp;B / EDM)</b><br/>2026-11-30</sub>
   </a>
 </td>
 <td width="33%" align="center" valign="top">
-  <a href="https://www.youtube.com/watch?v=FjOP3rywxVQ">
-    <img src="https://i.ytimg.com/vi/FjOP3rywxVQ/mqdefault.jpg" width="260" alt="The Binary of Being – David Cox, Joseph Berkson &amp; Logistic Regression (Official Dark Electronic Pop)" /><br/>
-    <sub><b>The Binary of Being – David Cox, Joseph Berkson &amp; Logistic Regression (Official Dark Electronic Pop)</b><br/>2026-10-30</sub>
+  <a href="https://www.youtube.com/watch?v=GE-tXyxMH0k">
+    <img src="https://i.ytimg.com/vi/GE-tXyxMH0k/mqdefault.jpg" width="260" alt="Solitaire – Stanisław Ulam, John von Neumann &amp; Monte Carlo Simulation (Official EDM / Synth-Rock)" /><br/>
+    <sub><b>Solitaire – Stanisław Ulam, John von Neumann &amp; Monte Carlo Simulation (Official EDM / Synth-Rock)</b><br/>2026-11-30</sub>
   </a>
 </td>
 </tr></table>
