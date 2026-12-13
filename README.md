@@ -217,6 +217,8 @@ Supervisor + ML Sub-Agents (`Classification`, `Regression`, `Clustering`, `TimeS
 <!-- CREDLY-BADGES:START -->
 <div align="center">
 
+  <a href="https://www.credly.com/badges/86245e73-6561-4f0b-8d35-d4406e1d129b/public_url" title="Deploy Gemini with Workspace Data Sources and Model Armor — Google Cloud (Dec 2026)"><img src="https://images.credly.com/images/91c79b65-3aab-4bcb-b056-e50e0b18f42f/blob" width="72" height="72" alt="Deploy Gemini with Workspace Data Sources and Model Armor — Google Cloud (Dec 2026)" /></a>&nbsp;
+  <a href="https://www.credly.com/badges/193aa360-f142-4109-975d-4cafde2fba24/public_url" title="Govern Agent Access with Gemini platform — Google Cloud (Dec 2026)"><img src="https://images.credly.com/images/fcd340b4-b148-4cd0-9d94-cb9957668ab3/blob" width="72" height="72" alt="Govern Agent Access with Gemini platform — Google Cloud (Dec 2026)" /></a>&nbsp;
   <a href="https://www.credly.com/badges/4386b5f2-72d0-49df-845e-11f7828dec07/public_url" title="Build with Gemini - Track 2: Platform IT Developer — Explore Google Cloud (Oct 2026)"><img src="https://images.credly.com/images/14be11f8-a5c2-4465-b04c-97229f1e3ae2/blob" width="72" height="72" alt="Build with Gemini - Track 2: Platform IT Developer — Explore Google Cloud (Oct 2026)" /></a>&nbsp;
   <a href="https://www.credly.com/badges/bdc35b6d-823e-443f-8f93-47d57fbecf60/public_url" title="Deploy an Agent with Agent Development Kit (ADK) — Google Cloud (Sep 2026)"><img src="https://images.credly.com/images/e9c45e2a-a48e-4686-99df-7de0ccd6dae7/blob" width="72" height="72" alt="Deploy an Agent with Agent Development Kit (ADK) — Google Cloud (Sep 2026)" /></a>&nbsp;
   <a href="https://www.credly.com/badges/a04fd2d7-e28d-4dd6-adda-6e6670fec84b/public_url" title="Evaluate and Improve Agent Development Kit Agents — Google Cloud (Sep 2026)"><img src="https://images.credly.com/images/b1800059-b7de-4065-851d-678287ea0720/blob" width="72" height="72" alt="Evaluate and Improve Agent Development Kit Agents — Google Cloud (Sep 2026)" /></a>&nbsp;
@@ -227,7 +229,7 @@ Supervisor + ML Sub-Agents (`Classification`, `Regression`, `Clustering`, `TimeS
   <a href="https://www.credly.com/badges/c3161482-efe8-4fb3-a3a4-9ac5d7682d24/public_url" title="Machine Learning with Python — Coursera (Jun 2021)"><img src="https://images.credly.com/images/f283df3d-1780-4c2d-947d-fc80eae0953b/image.png" width="72" height="72" alt="Machine Learning with Python — Coursera (Jun 2021)" /></a>&nbsp;
   <a href="https://www.credly.com/badges/a0e4eeca-bc00-4811-bc7b-5aa8e6535178/public_url" title="Python for Data Science — IBM (May 2019)"><img src="https://images.credly.com/images/b40db465-587f-45eb-a854-af8630a630e7/blob" width="72" height="72" alt="Python for Data Science — IBM (May 2019)" /></a>
 
-<sub><b>9 Live Credly Digital Badges</b> · Auto-synced via GitHub Actions · Click any badge to verify</sub>
+<sub><b>11 Live Credly Digital Badges</b> · Auto-synced via GitHub Actions · Click any badge to verify</sub>
 
 </div>
 <!-- CREDLY-BADGES:END -->
