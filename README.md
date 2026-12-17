@@ -165,10 +165,10 @@ Supervisor + ML Sub-Agents (`Classification`, `Regression`, `Clustering`, `TimeS
 ### ✍️ Standalone Articles & *Algorhythm Chronicles*
 
 <!-- WRITING-FEED:START -->
+- **[Inside agy-thought-drift (v3.10.0): Catching Silent Coding-Agent Drift Locally](https://pub.towardsai.net/inside-agy-thought-drift-v3-10-0-catching-silent-coding-agent-drift-locally-1320201eabb8)** — *Towards AI* · `Dec 2026`
+- **[How I Built a Production Google Antigravity Plugin](https://pub.towardsai.net/how-i-built-a-production-google-antigravity-plugin-e31f7409c220)** — *Towards AI* · `Dec 2026`
 - **[The Specialized Frontier: An Inquiry into Gated AI Architectures and the Cooperative Safety Flywheel](https://pub.towardsai.net/the-specialized-frontier-an-inquiry-into-gated-ai-architectures-and-the-cooperative-safety-0f10f1546ad6)** — *Towards AI* · `Aug 2026`
 - **[LangGraph Multi-Agent Architecture: Building a Self-Critiquing AI Debate System](https://pub.towardsai.net/langgraph-multi-agent-architecture-building-a-self-critiquing-ai-debate-system-971a7ad881d9)** — *Towards AI* · `May 2026`
-- **[LLM Drift Explained: Do AI Models Lose Themselves Under Adversarial Pressure?](https://pub.towardsai.net/do-ai-models-lose-themselves-exploring-llm-drift-through-adversarial-debate-a37e0c75012b)** — *Towards AI* · `May 2026`
-- **[The $1.5 Million Difference: Why Benchmarks are Only 10% of the AI Agent Story](https://www.linkedin.com/pulse/15-million-difference-why-benchmarks-only-10-ai-agent-rishav-saigal-ao4jc/)** — *LinkedIn* · `Mar 2026`
 <!-- WRITING-FEED:END -->
 
 <details>
@@ -177,10 +177,12 @@ Supervisor + ML Sub-Agents (`Classification`, `Regression`, `Clustering`, `TimeS
 <br/>
 
 <!-- WRITING-ARCHIVE:START -->
-1. **[AutoML on Autopilot](https://pub.towardsai.net/automl-on-autopilot-c8939bca8f8f)** — *Towards AI* · `Mar 2026`
-2. **[CognitoEDA](https://medium.com/@rishavsaigal/cognitoeda-bcbd3567e6d2)** — *Medium* · `Aug 2025`
-3. **[Beyond Prediction: Generative AI's Probabilistic Future in Time Series](https://medium.com/@rishavsaigal/the-generative-ai-revolution-moving-beyond-what-will-happen-to-what-could-happen-in-time-f820ed5263f1)** — *Medium* · `Jun 2025`
-4. **[Unlocking Time Series with LLMs: A New Era with TimeCAP](https://medium.com/@rishavsaigal/unlocking-time-series-with-llms-99a369f45447)** — *Medium* · `Jun 2025`
+1. **[LLM Drift Explained: Do AI Models Lose Themselves Under Adversarial Pressure?](https://pub.towardsai.net/do-ai-models-lose-themselves-exploring-llm-drift-through-adversarial-debate-a37e0c75012b)** — *Towards AI* · `May 2026`
+2. **[The $1.5 Million Difference: Why Benchmarks are Only 10% of the AI Agent Story](https://www.linkedin.com/pulse/15-million-difference-why-benchmarks-only-10-ai-agent-rishav-saigal-ao4jc/)** — *LinkedIn* · `Mar 2026`
+3. **[AutoML on Autopilot](https://pub.towardsai.net/automl-on-autopilot-c8939bca8f8f)** — *Towards AI* · `Mar 2026`
+4. **[CognitoEDA](https://medium.com/@rishavsaigal/cognitoeda-bcbd3567e6d2)** — *Medium* · `Aug 2025`
+5. **[Beyond Prediction: Generative AI's Probabilistic Future in Time Series](https://medium.com/@rishavsaigal/the-generative-ai-revolution-moving-beyond-what-will-happen-to-what-could-happen-in-time-f820ed5263f1)** — *Medium* · `Jun 2025`
+6. **[Unlocking Time Series with LLMs: A New Era with TimeCAP](https://medium.com/@rishavsaigal/unlocking-time-series-with-llms-99a369f45447)** — *Medium* · `Jun 2025`
 <!-- WRITING-ARCHIVE:END -->
 
 </details>
@@ -217,6 +219,7 @@ Supervisor + ML Sub-Agents (`Classification`, `Regression`, `Clustering`, `TimeS
 <!-- CREDLY-BADGES:START -->
 <div align="center">
 
+  <a href="https://www.credly.com/badges/daba5451-5ce8-4d6a-aee6-9405e4b2886f/public_url" title="Connect Agents and MCP Servers to Gemini — Google Cloud (Dec 2026)"><img src="https://images.credly.com/images/d750dd1a-93eb-4751-b8ee-fd38fcfed997/blob" width="72" height="72" alt="Connect Agents and MCP Servers to Gemini — Google Cloud (Dec 2026)" /></a>&nbsp;
   <a href="https://www.credly.com/badges/86245e73-6561-4f0b-8d35-d4406e1d129b/public_url" title="Deploy Gemini with Workspace Data Sources and Model Armor — Google Cloud (Dec 2026)"><img src="https://images.credly.com/images/91c79b65-3aab-4bcb-b056-e50e0b18f42f/blob" width="72" height="72" alt="Deploy Gemini with Workspace Data Sources and Model Armor — Google Cloud (Dec 2026)" /></a>&nbsp;
   <a href="https://www.credly.com/badges/193aa360-f142-4109-975d-4cafde2fba24/public_url" title="Govern Agent Access with Gemini platform — Google Cloud (Dec 2026)"><img src="https://images.credly.com/images/fcd340b4-b148-4cd0-9d94-cb9957668ab3/blob" width="72" height="72" alt="Govern Agent Access with Gemini platform — Google Cloud (Dec 2026)" /></a>&nbsp;
   <a href="https://www.credly.com/badges/4386b5f2-72d0-49df-845e-11f7828dec07/public_url" title="Build with Gemini - Track 2: Platform IT Developer — Explore Google Cloud (Oct 2026)"><img src="https://images.credly.com/images/14be11f8-a5c2-4465-b04c-97229f1e3ae2/blob" width="72" height="72" alt="Build with Gemini - Track 2: Platform IT Developer — Explore Google Cloud (Oct 2026)" /></a>&nbsp;
@@ -229,7 +232,7 @@ Supervisor + ML Sub-Agents (`Classification`, `Regression`, `Clustering`, `TimeS
   <a href="https://www.credly.com/badges/c3161482-efe8-4fb3-a3a4-9ac5d7682d24/public_url" title="Machine Learning with Python — Coursera (Jun 2021)"><img src="https://images.credly.com/images/f283df3d-1780-4c2d-947d-fc80eae0953b/image.png" width="72" height="72" alt="Machine Learning with Python — Coursera (Jun 2021)" /></a>&nbsp;
   <a href="https://www.credly.com/badges/a0e4eeca-bc00-4811-bc7b-5aa8e6535178/public_url" title="Python for Data Science — IBM (May 2019)"><img src="https://images.credly.com/images/b40db465-587f-45eb-a854-af8630a630e7/blob" width="72" height="72" alt="Python for Data Science — IBM (May 2019)" /></a>
 
-<sub><b>11 Live Credly Digital Badges</b> · Auto-synced via GitHub Actions · Click any badge to verify</sub>
+<sub><b>12 Live Credly Digital Badges</b> · Auto-synced via GitHub Actions · Click any badge to verify</sub>
 
 </div>
 <!-- CREDLY-BADGES:END -->
