@@ -14,9 +14,9 @@
   <!-- Animated Typing Telemetry Banner (Dark / Light Adaptive) -->
   <a href="https://rishavsaigal.web.app/">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=19&duration=2600&pause=850&color=58A6FF&center=true&vCenter=true&width=780&lines=Building+Autonomous+Multi-Agent+AI+Systems;Quantifying+LLM+Behavioral+Drift+%26+Calcification;FastMCP+%C2%B7+Google+ADK+%C2%B7+LangGraph+%C2%B7+A2UI;Open-Source+AI+Tooling+%26+Zenodo+Benchmarks;Creator+%40+Algorhythm+Chronicles+%C2%B7+Mechanical+Horology" />
-      <source media="(prefers-color-scheme: light)" srcset="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=19&duration=2600&pause=850&color=0F2942&center=true&vCenter=true&width=780&lines=Building+Autonomous+Multi-Agent+AI+Systems;Quantifying+LLM+Behavioral+Drift+%26+Calcification;FastMCP+%C2%B7+Google+ADK+%C2%B7+LangGraph+%C2%B7+A2UI;Open-Source+AI+Tooling+%26+Zenodo+Benchmarks;Creator+%40+Algorhythm+Chronicles+%C2%B7+Mechanical+Horology" />
-      <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=19&duration=2600&pause=850&color=58A6FF&center=true&vCenter=true&width=780&lines=Building+Autonomous+Multi-Agent+AI+Systems;Quantifying+LLM+Behavioral+Drift+%26+Calcification;FastMCP+%C2%B7+Google+ADK+%C2%B7+LangGraph+%C2%B7+A2UI;Open-Source+AI+Tooling+%26+Zenodo+Benchmarks;Creator+%40+Algorhythm+Chronicles+%C2%B7+Mechanical+Horology" alt="Animated Builder Highlights" />
+      <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=19&duration=2600&pause=850&color=58A6FF&center=true&vCenter=true&width=780&lines=Building+Autonomous+Multi-Agent+AI+Systems;Quantifying+LLM+Behavioral+Drift+%26+Calcification;FastMCP+%C2%B7+MCP+Apps+%C2%B7+Google+ADK+%C2%B7+LangGraph+%C2%B7+A2UI;Open-Source+AI+Tooling+%26+Zenodo+Benchmarks;Creator+%40+Algorhythm+Chronicles+%C2%B7+Mechanical+Horology" />
+      <source media="(prefers-color-scheme: light)" srcset="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=19&duration=2600&pause=850&color=0F2942&center=true&vCenter=true&width=780&lines=Building+Autonomous+Multi-Agent+AI+Systems;Quantifying+LLM+Behavioral+Drift+%26+Calcification;FastMCP+%C2%B7+MCP+Apps+%C2%B7+Google+ADK+%C2%B7+LangGraph+%C2%B7+A2UI;Open-Source+AI+Tooling+%26+Zenodo+Benchmarks;Creator+%40+Algorhythm+Chronicles+%C2%B7+Mechanical+Horology" />
+      <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=19&duration=2600&pause=850&color=58A6FF&center=true&vCenter=true&width=780&lines=Building+Autonomous+Multi-Agent+AI+Systems;Quantifying+LLM+Behavioral+Drift+%26+Calcification;FastMCP+%C2%B7+MCP+Apps+%C2%B7+Google+ADK+%C2%B7+LangGraph+%C2%B7+A2UI;Open-Source+AI+Tooling+%26+Zenodo+Benchmarks;Creator+%40+Algorhythm+Chronicles+%C2%B7+Mechanical+Horology" alt="Animated Builder Highlights" />
     </picture>
   </a>
 
@@ -42,6 +42,18 @@
 <tr>
 <td width="50%" valign="top">
 
+#### 🧭 [`agy-thought-drift`](https://github.com/Rishav1996/agy-thought-drift)
+![Stars](https://img.shields.io/github/stars/Rishav1996/agy-thought-drift?style=flat-square&color=58a6ff&labelColor=131922)
+![MCP App](https://img.shields.io/badge/MCP_App-131922?style=flat-square&logo=fastapi&logoColor=52b788)
+![Antigravity](https://img.shields.io/badge/Antigravity_Plugin-131922?style=flat-square&logo=google&logoColor=58a6ff)
+
+Local-first Google Antigravity plugin & MCP App (`v3.10.0`) catching silent coding-agent drift across 64D tri-modal lenses, `ruptures.Pelt` changepoints, two-stage pre-execution guardrails, and SHA-256 Merkle telemetry.
+
+[Code](https://github.com/Rishav1996/agy-thought-drift) · [Paper](https://pub.towardsai.net/inside-agy-thought-drift-v3-10-0-catching-silent-coding-agent-drift-locally-1320201eabb8) · [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25186344.svg)](https://doi.org/10.5281/zenodo.25186344)
+
+</td>
+<td width="50%" valign="top">
+
 #### ⚡ [`a2ui-ad-component`](https://github.com/Rishav1996/a2ui-ad-component)
 ![Stars](https://img.shields.io/github/stars/Rishav1996/a2ui-ad-component?style=flat-square&color=58a6ff&labelColor=131922)
 ![FastMCP](https://img.shields.io/badge/FastMCP-131922?style=flat-square&logo=fastapi&logoColor=52b788)
@@ -52,6 +64,8 @@ Decouples sponsored UI slots from LLM reasoning kernels via FastMCP + Google A2U
 [Code](https://github.com/Rishav1996/a2ui-ad-component) · [Paper](https://www.towardsdeeplearning.com/the-300b-search-dilemma-decoupling-commercial-components-from-llm-reasoning-in-conversational-ai-e41c3d2d5152) · [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.23900459.svg)](https://doi.org/10.5281/zenodo.23900459)
 
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 
 #### 🚀 [`model-router`](https://github.com/Rishav1996/model-router)
@@ -64,8 +78,6 @@ Two-axis routing skill scoring *capability floor* and *cost exposure* separately
 [Code](https://github.com/Rishav1996/model-router) · [Paper](https://www.towardsdeeplearning.com/claude-model-routing-stop-scoring-complexity-score-these-two-things-instead-a6505c9053ce) · [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.21520843.svg)](https://doi.org/10.5281/zenodo.21520843)
 
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 
 #### 🔬 [`LLMDriftExperiment`](https://github.com/Rishav1996/LLMDriftExperiment)
@@ -78,28 +90,17 @@ Adversarial multi-agent debate benchmark tracking 22 signals across 5 dimensions
 [Code](https://github.com/Rishav1996/LLMDriftExperiment) · [Paper](https://medium.com/towards-artificial-intelligence/measuring-behavioral-drift-in-llms-22-signals-5-dimensions-and-the-calcification-effect-aeaeb904d096) · [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.20032071.svg)](https://doi.org/10.5281/zenodo.20032071)
 
 </td>
-<td width="50%" valign="top">
-
-#### 🤖 [`PyCaretAgent`](https://github.com/Rishav1996/PyCaretAgent)
-![Stars](https://img.shields.io/github/stars/Rishav1996/PyCaretAgent?style=flat-square&color=58a6ff&labelColor=131922)
-![Google ADK](https://img.shields.io/badge/Google_ADK-131922?style=flat-square&logo=google&logoColor=58a6ff)
-![Docker](https://img.shields.io/badge/Docker-131922?style=flat-square&logo=docker&logoColor=52b788)
-
-Supervisor + ML Sub-Agents (`Classification`, `Regression`, `Clustering`, `TimeSeries`) with retry loops and FastAPI + Dockerfile emission.
-
-[Explore Repository →](https://github.com/Rishav1996/PyCaretAgent)
-
-</td>
 </tr>
 </table>
 
 <details>
-<summary><strong>⚙️ More Open-Source Labs (4 Additional Repositories)</strong></summary>
+<summary><strong>⚙️ More Open-Source Labs (5 Additional Repositories)</strong></summary>
 
 <br/>
 
 | Repository | What It Builds |
 |:---|:---|
+| [**`PyCaretAgent`**](https://github.com/Rishav1996/PyCaretAgent) | Autonomous ML supervisor + sub-agents (**Google ADK + Docker**) with retry loops & FastAPI emission |
 | [**`CognitoEDA`**](https://github.com/Rishav1996/CognitoEDA) | Autonomous multi-agent exploratory data analysis with **LangGraph + Gemini + Streamlit** |
 | [**`AI-MLOps-TimeSeries`**](https://github.com/Rishav1996/AI-MLOps-TimeSeries) | Self-hosted forecasting sandbox (**SARIMAX, Prophet, LSTM**) with Celery, Redis, MLflow & drift triggers |
 | [**`PyCaret-MLOps`**](https://github.com/Rishav1996/PyCaret-MLOps) | Containerized training and automated inference pipelines targeting **AWS & Hugging Face Spaces** |
@@ -165,10 +166,10 @@ Supervisor + ML Sub-Agents (`Classification`, `Regression`, `Clustering`, `TimeS
 ### ✍️ Standalone Articles & *Algorhythm Chronicles*
 
 <!-- WRITING-FEED:START -->
-- **[Inside agy-thought-drift (v3.10.0): Catching Silent Coding-Agent Drift Locally](https://pub.towardsai.net/inside-agy-thought-drift-v3-10-0-catching-silent-coding-agent-drift-locally-1320201eabb8)** — *Towards AI* · `Dec 2026`
 - **[How I Built a Production Google Antigravity Plugin](https://pub.towardsai.net/how-i-built-a-production-google-antigravity-plugin-e31f7409c220)** — *Towards AI* · `Dec 2026`
 - **[The Specialized Frontier: An Inquiry into Gated AI Architectures and the Cooperative Safety Flywheel](https://pub.towardsai.net/the-specialized-frontier-an-inquiry-into-gated-ai-architectures-and-the-cooperative-safety-0f10f1546ad6)** — *Towards AI* · `Aug 2026`
 - **[LangGraph Multi-Agent Architecture: Building a Self-Critiquing AI Debate System](https://pub.towardsai.net/langgraph-multi-agent-architecture-building-a-self-critiquing-ai-debate-system-971a7ad881d9)** — *Towards AI* · `May 2026`
+- **[LLM Drift Explained: Do AI Models Lose Themselves Under Adversarial Pressure?](https://pub.towardsai.net/do-ai-models-lose-themselves-exploring-llm-drift-through-adversarial-debate-a37e0c75012b)** — *Towards AI* · `May 2026`
 <!-- WRITING-FEED:END -->
 
 <details>
@@ -177,12 +178,11 @@ Supervisor + ML Sub-Agents (`Classification`, `Regression`, `Clustering`, `TimeS
 <br/>
 
 <!-- WRITING-ARCHIVE:START -->
-1. **[LLM Drift Explained: Do AI Models Lose Themselves Under Adversarial Pressure?](https://pub.towardsai.net/do-ai-models-lose-themselves-exploring-llm-drift-through-adversarial-debate-a37e0c75012b)** — *Towards AI* · `May 2026`
-2. **[The $1.5 Million Difference: Why Benchmarks are Only 10% of the AI Agent Story](https://www.linkedin.com/pulse/15-million-difference-why-benchmarks-only-10-ai-agent-rishav-saigal-ao4jc/)** — *LinkedIn* · `Mar 2026`
-3. **[AutoML on Autopilot](https://pub.towardsai.net/automl-on-autopilot-c8939bca8f8f)** — *Towards AI* · `Mar 2026`
-4. **[CognitoEDA](https://medium.com/@rishavsaigal/cognitoeda-bcbd3567e6d2)** — *Medium* · `Aug 2025`
-5. **[Beyond Prediction: Generative AI's Probabilistic Future in Time Series](https://medium.com/@rishavsaigal/the-generative-ai-revolution-moving-beyond-what-will-happen-to-what-could-happen-in-time-f820ed5263f1)** — *Medium* · `Jun 2025`
-6. **[Unlocking Time Series with LLMs: A New Era with TimeCAP](https://medium.com/@rishavsaigal/unlocking-time-series-with-llms-99a369f45447)** — *Medium* · `Jun 2025`
+1. **[The $1.5 Million Difference: Why Benchmarks are Only 10% of the AI Agent Story](https://www.linkedin.com/pulse/15-million-difference-why-benchmarks-only-10-ai-agent-rishav-saigal-ao4jc/)** — *LinkedIn* · `Mar 2026`
+2. **[AutoML on Autopilot](https://pub.towardsai.net/automl-on-autopilot-c8939bca8f8f)** — *Towards AI* · `Mar 2026`
+3. **[CognitoEDA](https://medium.com/@rishavsaigal/cognitoeda-bcbd3567e6d2)** — *Medium* · `Aug 2025`
+4. **[Beyond Prediction: Generative AI's Probabilistic Future in Time Series](https://medium.com/@rishavsaigal/the-generative-ai-revolution-moving-beyond-what-will-happen-to-what-could-happen-in-time-f820ed5263f1)** — *Medium* · `Jun 2025`
+5. **[Unlocking Time Series with LLMs: A New Era with TimeCAP](https://medium.com/@rishavsaigal/unlocking-time-series-with-llms-99a369f45447)** — *Medium* · `Jun 2025`
 <!-- WRITING-ARCHIVE:END -->
 
 </details>

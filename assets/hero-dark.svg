@@ -62,5 +62,5 @@
   <text x="450" y="153" text-anchor="middle" font-family="'Segoe UI', 'Inter', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="600" letter-spacing="0.4" fill="#58a6ff">Multi-Agent Orchestration  ·  LLM Behavioral Drift  ·  Open-Source AI Tooling  ·  Horology</text>
 
   <!-- Sub-caption -->
-  <text x="450" y="179" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', 'SF Mono', Consolas, monospace" font-size="10.8" fill="#8b949e">FastMCP · Google ADK · LangGraph · A2UI · Zenodo Open Benchmarks · Algorhythm Chronicles</text>
+  <text x="450" y="179" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', 'SF Mono', Consolas, monospace" font-size="10.8" fill="#8b949e">FastMCP · MCP Apps · Google ADK · LangGraph · A2UI · Zenodo Open Benchmarks · Algorhythm Chronicles</text>
 </svg>

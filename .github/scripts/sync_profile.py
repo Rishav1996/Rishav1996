@@ -43,6 +43,7 @@ YOUTUBE_ATOM_URL = "https://www.youtube.com/feeds/videos.xml?channel_id=UCh2Fmsv
 
 # Papers already paired 1:1 with code + Zenodo DOI in Research Labs
 TRIAD_PAPER_SLUGS = {
+    "1320201eabb8",  # Inside agy-thought-drift (v3.10.0) -> agy-thought-drift
     "e41c3d2d5152",  # The $300B Search Dilemma -> a2ui-ad-component
     "a6505c9053ce",  # Claude Model Routing -> model-router
     "aeaeb904d096",  # Measuring Behavioral Drift in LLMs -> LLMDriftExperiment
@@ -54,6 +55,14 @@ EXCLUDED_MEDIUM_SLUGS = TRIAD_PAPER_SLUGS | {
 }
 
 CURATED_STANDALONE_ARTICLES: list[dict[str, str]] = [
+    {
+        "title": "How I Built a Production Google Antigravity Plugin",
+        "venue": "Towards AI",
+        "date": "2026-12-16",
+        "display_date": "Dec 2026",
+        "url": "https://pub.towardsai.net/how-i-built-a-production-google-antigravity-plugin-e31f7409c220",
+        "slug": "e31f7409c220",
+    },
     {
         "title": "The Specialized Frontier: An Inquiry into Gated AI Architectures and the Cooperative Safety Flywheel",
         "venue": "Towards AI",
@@ -539,7 +548,7 @@ def build_hero_svg(mode: str) -> str:
             f'  <text x="450" y="153" text-anchor="middle" font-family="{SANS_FONT}" font-size="13.5" font-weight="600" letter-spacing="0.4" fill="{t["accent"]}">Multi-Agent Orchestration  ·  LLM Behavioral Drift  ·  Open-Source AI Tooling  ·  Horology</text>',
             "",
             "  <!-- Sub-caption -->",
-            f'  <text x="450" y="179" text-anchor="middle" font-family="{MONO_FONT}" font-size="10.8" fill="{t["muted"]}">FastMCP · Google ADK · LangGraph · A2UI · Zenodo Open Benchmarks · Algorhythm Chronicles</text>',
+            f'  <text x="450" y="179" text-anchor="middle" font-family="{MONO_FONT}" font-size="10.8" fill="{t["muted"]}">FastMCP · MCP Apps · Google ADK · LangGraph · A2UI · Zenodo Open Benchmarks · Algorhythm Chronicles</text>',
             "</svg>\n",
         ]
     )
@@ -557,7 +566,7 @@ def build_stack_svg(mode: str) -> str:
             "nodes",
             [
                 ["Google ADK", "LangGraph", "CrewAI", "LangChain"],
-                ["FastMCP", "A2UI", "Ollama", "Hugging Face"],
+                ["FastMCP", "MCP Apps", "A2UI", "Ollama", "Hugging Face"],
             ],
         ),
         (
@@ -685,7 +694,7 @@ def build_pulse_svg(
         f"{total_contribs} Annual Contributions  ·  "
         f"{gh['public_repos']} Repos  ·  "
         f"{gh['total_stars']} Stars  ·  "
-        f"3 Zenodo DOIs  ·  "
+        f"4 Zenodo DOIs  ·  "
         f"{credly_count} Credly Badges"
     )
 
