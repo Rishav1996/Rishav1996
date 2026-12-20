@@ -326,6 +326,8 @@ def fetch_credly_badges() -> list[dict[str, str]] | None:
         tpl = item.get("badge_template", {}) or {}
         name = str(tpl.get("name", "")).strip()
         issued = str(item.get("issued_at_date", "")).strip()
+        accepted_at = str(item.get("accepted_at", "") or item.get("issued_at", "") or issued).strip()
+        accepted_date = accepted_at[:10] if len(accepted_at) >= 10 else issued
         image_url = str(item.get("image_url") or (tpl.get("image") or {}).get("url") or "").strip()
         issuer_entities = (item.get("issuer") or {}).get("entities") or []
         issuer = "Credly"
@@ -334,14 +336,15 @@ def fetch_credly_badges() -> list[dict[str, str]] | None:
 
         if bid and name and image_url:
             try:
-                disp_date = datetime.strptime(issued, "%Y-%m-%d").strftime("%b %Y")
+                disp_date = datetime.strptime(accepted_date, "%Y-%m-%d").strftime("%b %Y")
             except ValueError:
-                disp_date = issued
+                disp_date = accepted_date
             badges.append(
                 {
                     "id": bid,
                     "title": name,
                     "issuer": issuer,
+                    "accepted_at": accepted_at,
                     "issued_at_date": issued,
                     "display_date": disp_date,
                     "url": f"https://www.credly.com/badges/{bid}/public_url",
@@ -349,7 +352,7 @@ def fetch_credly_badges() -> list[dict[str, str]] | None:
                 }
             )
 
-    badges.sort(key=lambda b: b["issued_at_date"], reverse=True)
+    badges.sort(key=lambda b: b["accepted_at"], reverse=True)
     return badges
 
 
@@ -977,7 +980,7 @@ def main() -> int:
     articles = fetch_standalone_articles()
     videos = fetch_youtube_videos()
 
-    credly_count = len(credly_badges) if credly_badges is not None else 9
+    credly_count = len(credly_badges) if credly_badges is not None else 12
 
     for mode in ("dark", "light"):
         (ASSETS_DIR / f"hero-{mode}.svg").write_text(build_hero_svg(mode), encoding="utf-8")

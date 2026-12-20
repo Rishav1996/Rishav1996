@@ -11,7 +11,7 @@
     <animate attributeName="opacity" values="1;0.35;1" dur="2.2s" repeatCount="indefinite"/>
   </circle>
   <text x="44" y="38" font-family="'JetBrains Mono', 'Fira Code', 'SF Mono', Consolas, monospace" font-size="11" font-weight="700" letter-spacing="0.8" fill="#1f2328">52-WEEK GITHUB ACTIVITY</text>
-  <text x="872" y="38" text-anchor="end" font-family="'JetBrains Mono', 'Fira Code', 'SF Mono', Consolas, monospace" font-size="10.8" fill="#57606a">437 Annual Contributions  ·  19 Repos  ·  9 Stars  ·  4 Zenodo DOIs  ·  9 Credly Badges</text>
+  <text x="872" y="38" text-anchor="end" font-family="'JetBrains Mono', 'Fira Code', 'SF Mono', Consolas, monospace" font-size="10.8" fill="#57606a">437 Annual Contributions  ·  19 Repos  ·  9 Stars  ·  4 Zenodo DOIs  ·  12 Credly Badges</text>
   <line x1="48.0" y1="58.0" x2="868.0" y2="58.0" stroke="#d0d7de" stroke-width="0.9" stroke-dasharray="3 4"/>
   <text x="40.0" y="61.5" text-anchor="end" font-family="'JetBrains Mono', 'Fira Code', 'SF Mono', Consolas, monospace" font-size="9.5" fill="#6e7781">40</text>
   <line x1="48.0" y1="102.0" x2="868.0" y2="102.0" stroke="#d0d7de" stroke-width="0.9" stroke-dasharray="3 4"/>
