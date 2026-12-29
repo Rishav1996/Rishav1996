@@ -40,6 +40,20 @@
 
 <table>
 <tr>
+<td colspan="2" width="100%" valign="top">
+
+#### 🎛️ [`ai-music-studio`](https://github.com/Rishav1996/ai-music-studio)
+![Stars](https://img.shields.io/github/stars/Rishav1996/ai-music-studio?style=flat-square&color=58a6ff&labelColor=131922)
+![Skill-First Gates](https://img.shields.io/badge/Skill--First_Gates-131922?style=flat-square&logo=python&logoColor=52b788)
+![GLSL](https://img.shields.io/badge/GLSL_&_Adversarial_QA-131922?style=flat-square&logo=opengl&logoColor=c5a059)
+
+Multi-stage GenAI pipeline enforcing Skill-First Execution Hard Gates across executable Python, GLSL shaders, and adversarial QA validators to prevent multi-agent drift in production workflows.
+
+[Code](https://github.com/Rishav1996/ai-music-studio) · [Paper](https://pub.towardsai.net/skill-first-gates-preventing-multi-agent-drift-in-production-genai-3ab181733059) · [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25677525.svg)](https://doi.org/10.5281/zenodo.25677525)
+
+</td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 
 #### 🧭 [`agy-thought-drift`](https://github.com/Rishav1996/agy-thought-drift)
@@ -166,10 +180,10 @@ Adversarial multi-agent debate benchmark tracking 22 signals across 5 dimensions
 ### ✍️ Standalone Articles & *Algorhythm Chronicles*
 
 <!-- WRITING-FEED:START -->
-- **[Skill-First Gates: Preventing Multi-Agent Drift in Production GenAI](https://pub.towardsai.net/skill-first-gates-preventing-multi-agent-drift-in-production-genai-3ab181733059)** — *Towards AI* · `Dec 2026`
 - **[How I Built a Production Google Antigravity Plugin](https://pub.towardsai.net/how-i-built-a-production-google-antigravity-plugin-e31f7409c220)** — *Towards AI* · `Dec 2026`
 - **[The Specialized Frontier: An Inquiry into Gated AI Architectures and the Cooperative Safety Flywheel](https://pub.towardsai.net/the-specialized-frontier-an-inquiry-into-gated-ai-architectures-and-the-cooperative-safety-0f10f1546ad6)** — *Towards AI* · `Aug 2026`
 - **[LangGraph Multi-Agent Architecture: Building a Self-Critiquing AI Debate System](https://pub.towardsai.net/langgraph-multi-agent-architecture-building-a-self-critiquing-ai-debate-system-971a7ad881d9)** — *Towards AI* · `May 2026`
+- **[LLM Drift Explained: Do AI Models Lose Themselves Under Adversarial Pressure?](https://pub.towardsai.net/do-ai-models-lose-themselves-exploring-llm-drift-through-adversarial-debate-a37e0c75012b)** — *Towards AI* · `May 2026`
 <!-- WRITING-FEED:END -->
 
 <details>
@@ -178,12 +192,11 @@ Adversarial multi-agent debate benchmark tracking 22 signals across 5 dimensions
 <br/>
 
 <!-- WRITING-ARCHIVE:START -->
-1. **[LLM Drift Explained: Do AI Models Lose Themselves Under Adversarial Pressure?](https://pub.towardsai.net/do-ai-models-lose-themselves-exploring-llm-drift-through-adversarial-debate-a37e0c75012b)** — *Towards AI* · `May 2026`
-2. **[The $1.5 Million Difference: Why Benchmarks are Only 10% of the AI Agent Story](https://www.linkedin.com/pulse/15-million-difference-why-benchmarks-only-10-ai-agent-rishav-saigal-ao4jc/)** — *LinkedIn* · `Mar 2026`
-3. **[AutoML on Autopilot](https://pub.towardsai.net/automl-on-autopilot-c8939bca8f8f)** — *Towards AI* · `Mar 2026`
-4. **[CognitoEDA](https://medium.com/@rishavsaigal/cognitoeda-bcbd3567e6d2)** — *Medium* · `Aug 2025`
-5. **[Beyond Prediction: Generative AI's Probabilistic Future in Time Series](https://medium.com/@rishavsaigal/the-generative-ai-revolution-moving-beyond-what-will-happen-to-what-could-happen-in-time-f820ed5263f1)** — *Medium* · `Jun 2025`
-6. **[Unlocking Time Series with LLMs: A New Era with TimeCAP](https://medium.com/@rishavsaigal/unlocking-time-series-with-llms-99a369f45447)** — *Medium* · `Jun 2025`
+1. **[The $1.5 Million Difference: Why Benchmarks are Only 10% of the AI Agent Story](https://www.linkedin.com/pulse/15-million-difference-why-benchmarks-only-10-ai-agent-rishav-saigal-ao4jc/)** — *LinkedIn* · `Mar 2026`
+2. **[AutoML on Autopilot](https://pub.towardsai.net/automl-on-autopilot-c8939bca8f8f)** — *Towards AI* · `Mar 2026`
+3. **[CognitoEDA](https://medium.com/@rishavsaigal/cognitoeda-bcbd3567e6d2)** — *Medium* · `Aug 2025`
+4. **[Beyond Prediction: Generative AI's Probabilistic Future in Time Series](https://medium.com/@rishavsaigal/the-generative-ai-revolution-moving-beyond-what-will-happen-to-what-could-happen-in-time-f820ed5263f1)** — *Medium* · `Jun 2025`
+5. **[Unlocking Time Series with LLMs: A New Era with TimeCAP](https://medium.com/@rishavsaigal/unlocking-time-series-with-llms-99a369f45447)** — *Medium* · `Jun 2025`
 <!-- WRITING-ARCHIVE:END -->
 
 </details>

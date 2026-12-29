@@ -5,10 +5,11 @@ Automated animated SVG engine & live profile sync for Rishav1996/Rishav1996.
 Uses Python standard library only so GitHub Actions executes with zero external pip installs.
 - Fetches live GitHub user/repo stats, exact daily contributions (tooltip + calendar),
   Credly badges, Medium RSS articles (deduplicated against DOI triads), and YouTube Atom videos.
-- Generates 6 adaptive Dark/Light Executive Studio SVGs in assets/ (SMIL <animate*>):
+- Generates 8 adaptive Dark/Light Executive Studio SVGs in assets/ (SMIL <animate*>):
     1. hero-dark.svg / hero-light.svg     (Flowing dual waves, twinkling stars, 3Hz horology wheel)
-    2. pulse-dark.svg / pulse-light.svg   (Genuine 52-week contribution area chart + animated language bar)
-    3. footer-dark.svg / footer-light.svg (Counter-flowing dual waves + rising signal dots)
+    2. stack-dark.svg / stack-light.svg   (Executive Studio Stack & Tooling Bento Matrix)
+    3. pulse-dark.svg / pulse-light.svg   (Genuine 52-week contribution area chart + animated language bar)
+    4. footer-dark.svg / footer-light.svg (Counter-flowing dual waves + rising signal dots)
 - Updates marker blocks in README.md with zero resume highlights and zero duplication.
 """
 
@@ -43,6 +44,7 @@ YOUTUBE_ATOM_URL = "https://www.youtube.com/feeds/videos.xml?channel_id=UCh2Fmsv
 
 # Papers already paired 1:1 with code + Zenodo DOI in Research Labs
 TRIAD_PAPER_SLUGS = {
+    "3ab181733059",  # Skill-First Gates -> ai-music-studio
     "1320201eabb8",  # Inside agy-thought-drift (v3.10.0) -> agy-thought-drift
     "e41c3d2d5152",  # The $300B Search Dilemma -> a2ui-ad-component
     "a6505c9053ce",  # Claude Model Routing -> model-router
@@ -697,7 +699,7 @@ def build_pulse_svg(
         f"{total_contribs} Annual Contributions  ·  "
         f"{gh['public_repos']} Repos  ·  "
         f"{gh['total_stars']} Stars  ·  "
-        f"4 Zenodo DOIs  ·  "
+        f"5 Zenodo DOIs  ·  "
         f"{credly_count} Credly Badges"
     )
 

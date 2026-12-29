@@ -10,9 +10,26 @@ authors:
     email: "rishavsaigal@gmail.com"
 url: "https://rishavsaigal.web.app/"
 repository-code: "https://github.com/Rishav1996/Rishav1996"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.25677525"
+    description: "ai-music-studio — Skill-First Execution Hard Gates for Multi-Agent GenAI Pipelines"
+  - type: doi
+    value: "10.5281/zenodo.25186344"
+    description: "agy-thought-drift (v3.10.0) — Tri-Modal Coding-Agent Drift Inspector & MCP App"
+  - type: doi
+    value: "10.5281/zenodo.23900459"
+    description: "a2ui-ad-component — Decoupled Commercial Component Architecture for Conversational AI"
+  - type: doi
+    value: "10.5281/zenodo.21520843"
+    description: "model-router — Two-Axis Capability Floor vs. Cost Exposure Routing Skill"
+  - type: doi
+    value: "10.5281/zenodo.20032071"
+    description: "LLMDriftExperiment — Quantitative Framework for Measuring Behavioural Drift via Adversarial Debate"
 keywords:
   - "Agentic AI"
   - "Multi-Agent Systems"
+  - "Skill-First Gates"
   - "LLM Behavioral Drift"
   - "Calcification Effect"
   - "Model Routing"
