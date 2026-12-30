@@ -13,7 +13,7 @@ repository-code: "https://github.com/Rishav1996/Rishav1996"
 identifiers:
   - type: doi
     value: "10.5281/zenodo.25677525"
-    description: "ai-music-studio — Skill-First Execution Hard Gates for Multi-Agent GenAI Pipelines"
+    description: "ai-music-studio — Skill-First Execution Hard Gates for Multi-Agent GenAI Pipelines (Towards AI: https://pub.towardsai.net/skill-first-gates-preventing-multi-agent-drift-in-production-genai-3ab181733059)"
   - type: doi
     value: "10.5281/zenodo.25186344"
     description: "agy-thought-drift (v3.10.0) — Tri-Modal Coding-Agent Drift Inspector & MCP App"
@@ -25,7 +25,7 @@ identifiers:
     description: "model-router — Two-Axis Capability Floor vs. Cost Exposure Routing Skill"
   - type: doi
     value: "10.5281/zenodo.20032071"
-    description: "LLMDriftExperiment — Quantitative Framework for Measuring Behavioural Drift via Adversarial Debate"
+    description: "LLMDriftExperiment — Quantitative Framework for Measuring Behavioural Drift via Adversarial Debate (cited in arXiv:2609.00595)"
 keywords:
   - "Agentic AI"
   - "Multi-Agent Systems"
@@ -38,3 +38,6 @@ keywords:
   - "MCP Apps"
   - "Time Series MLOps"
   - "Causal Inference"
+  - "OpenTelemetry"
+  - "Marketing Mix Modeling"
+  - "Vertex AI"

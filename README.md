@@ -101,7 +101,7 @@ Two-axis routing skill scoring *capability floor* and *cost exposure* separately
 
 Adversarial multi-agent debate benchmark tracking 22 signals across 5 dimensions to measure stance drift and a **self-coined calcification effect**.
 
-[Code](https://github.com/Rishav1996/LLMDriftExperiment) · [Paper](https://medium.com/towards-artificial-intelligence/measuring-behavioral-drift-in-llms-22-signals-5-dimensions-and-the-calcification-effect-aeaeb904d096) · [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.20032071.svg)](https://doi.org/10.5281/zenodo.20032071)
+[Code](https://github.com/Rishav1996/LLMDriftExperiment) · [Paper](https://medium.com/towards-artificial-intelligence/measuring-behavioral-drift-in-llms-22-signals-5-dimensions-and-the-calcification-effect-aeaeb904d096) · [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.20032071.svg)](https://doi.org/10.5281/zenodo.20032071) · [![Cited: arXiv:2609.00595](https://img.shields.io/badge/Cited-arXiv:2609.00595-131922?style=flat-square&logo=arxiv&logoColor=c5a059)](https://arxiv.org/pdf/2609.00595)
 
 </td>
 </tr>
