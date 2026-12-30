@@ -13,7 +13,7 @@ repository-code: "https://github.com/Rishav1996/Rishav1996"
 identifiers:
   - type: doi
     value: "10.5281/zenodo.25677525"
-    description: "ai-music-studio — Skill-First Execution Hard Gates for Multi-Agent GenAI Pipelines (Towards AI: https://pub.towardsai.net/skill-first-gates-preventing-multi-agent-drift-in-production-genai-3ab181733059)"
+    description: "ai-music-studio — Skill-First Execution Hard Gates for Multi-Agent GenAI Pipelines (Towards AI: https://medium.com/towards-artificial-intelligence/skill-first-gates-preventing-multi-agent-drift-in-production-genai-3ab181733059)"
   - type: doi
     value: "10.5281/zenodo.25186344"
     description: "agy-thought-drift (v3.10.0) — Tri-Modal Coding-Agent Drift Inspector & MCP App"

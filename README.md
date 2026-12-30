@@ -49,7 +49,7 @@
 
 Multi-stage GenAI pipeline enforcing Skill-First Execution Hard Gates across executable Python, GLSL shaders, and adversarial QA validators to prevent multi-agent drift in production workflows.
 
-[Code](https://github.com/Rishav1996/ai-music-studio) · [Paper](https://pub.towardsai.net/skill-first-gates-preventing-multi-agent-drift-in-production-genai-3ab181733059) · [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25677525.svg)](https://doi.org/10.5281/zenodo.25677525)
+[Code](https://github.com/Rishav1996/ai-music-studio) · [Paper](https://medium.com/towards-artificial-intelligence/skill-first-gates-preventing-multi-agent-drift-in-production-genai-3ab181733059) · [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25677525.svg)](https://doi.org/10.5281/zenodo.25677525)
 
 </td>
 </tr>
