@@ -51,12 +51,26 @@ TRIAD_PAPER_SLUGS = {
     "aeaeb904d096",  # Measuring Behavioral Drift in LLMs -> LLMDriftExperiment
 }
 
-# Superseded/duplicate drafts intentionally excluded
-EXCLUDED_MEDIUM_SLUGS = TRIAD_PAPER_SLUGS | {
-    "7935a75f8035",  # Superseded duplicate of AutoML on Autopilot
-}
+# Include all 14 Medium articles + 1 LinkedIn article in the Published Articles feed (zero hidden articles)
+EXCLUDED_MEDIUM_SLUGS: set[str] = set()
 
 CURATED_STANDALONE_ARTICLES: list[dict[str, str]] = [
+    {
+        "title": "Skill-First Gates: Preventing Multi-Agent Drift in Production GenAI",
+        "venue": "Towards AI",
+        "date": "2026-12-28",
+        "display_date": "Dec 2026",
+        "url": "https://medium.com/towards-artificial-intelligence/skill-first-gates-preventing-multi-agent-drift-in-production-genai-3ab181733059",
+        "slug": "3ab181733059",
+    },
+    {
+        "title": "Inside agy-thought-drift (v3.10.0): Catching Silent Coding-Agent Drift Locally",
+        "venue": "Towards AI",
+        "date": "2026-12-17",
+        "display_date": "Dec 2026",
+        "url": "https://pub.towardsai.net/inside-agy-thought-drift-v3-10-0-catching-silent-coding-agent-drift-locally-1320201eabb8",
+        "slug": "1320201eabb8",
+    },
     {
         "title": "How I Built a Production Google Antigravity Plugin",
         "venue": "Towards AI",
@@ -66,12 +80,36 @@ CURATED_STANDALONE_ARTICLES: list[dict[str, str]] = [
         "slug": "e31f7409c220",
     },
     {
+        "title": "The $300B Search Dilemma: Decoupling Commercial Components from LLM Reasoning in Conversational AI",
+        "venue": "Towards Deep Learning",
+        "date": "2026-11-03",
+        "display_date": "Nov 2026",
+        "url": "https://www.towardsdeeplearning.com/the-300b-search-dilemma-decoupling-commercial-components-from-llm-reasoning-in-conversational-ai-e41c3d2d5152",
+        "slug": "e41c3d2d5152",
+    },
+    {
         "title": "The Specialized Frontier: An Inquiry into Gated AI Architectures and the Cooperative Safety Flywheel",
         "venue": "Towards AI",
         "date": "2026-08-14",
         "display_date": "Aug 2026",
         "url": "https://pub.towardsai.net/the-specialized-frontier-an-inquiry-into-gated-ai-architectures-and-the-cooperative-safety-0f10f1546ad6",
         "slug": "0f10f1546ad6",
+    },
+    {
+        "title": "Claude Model Routing: Stop Scoring \"Complexity.\" Score These Two Things Instead.",
+        "venue": "Towards Deep Learning",
+        "date": "2026-07-24",
+        "display_date": "Jul 2026",
+        "url": "https://www.towardsdeeplearning.com/claude-model-routing-stop-scoring-complexity-score-these-two-things-instead-a6505c9053ce",
+        "slug": "a6505c9053ce",
+    },
+    {
+        "title": "Measuring Behavioral Drift in LLMs: 22 Signals, 5 Dimensions, and the Calcification Effect",
+        "venue": "Towards AI",
+        "date": "2026-05-03",
+        "display_date": "May 2026",
+        "url": "https://medium.com/towards-artificial-intelligence/measuring-behavioral-drift-in-llms-22-signals-5-dimensions-and-the-calcification-effect-aeaeb904d096",
+        "slug": "aeaeb904d096",
     },
     {
         "title": "LangGraph Multi-Agent Architecture: Building a Self-Critiquing AI Debate System",
@@ -96,6 +134,14 @@ CURATED_STANDALONE_ARTICLES: list[dict[str, str]] = [
         "display_date": "Mar 2026",
         "url": "https://www.linkedin.com/pulse/15-million-difference-why-benchmarks-only-10-ai-agent-rishav-saigal-ao4jc/",
         "slug": "ao4jc",
+    },
+    {
+        "title": "From Automation to Autonomy: The Evolution of AutoML on Autopilot",
+        "venue": "Towards AI",
+        "date": "2026-03-12",
+        "display_date": "Mar 2026",
+        "url": "https://pub.towardsai.net/from-automation-to-autonomy-the-evolution-of-automl-on-autopilot-7935a75f8035",
+        "slug": "7935a75f8035",
     },
     {
         "title": "AutoML on Autopilot",
