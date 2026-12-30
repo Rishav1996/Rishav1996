@@ -180,11 +180,10 @@ Adversarial multi-agent debate benchmark tracking 22 signals across 5 dimensions
 ### ✍️ Published Articles (14 Medium + 1 LinkedIn) & *Algorhythm Chronicles*
 
 <!-- WRITING-FEED:START -->
-- **[Skill-First Gates: Preventing Multi-Agent Drift in Production GenAI](https://medium.com/towards-artificial-intelligence/skill-first-gates-preventing-multi-agent-drift-in-production-genai-3ab181733059)** — *Towards AI (Medium)* · `Dec 2026`
-- **[Inside agy-thought-drift (v3.10.0): Catching Silent Coding-Agent Drift Locally](https://pub.towardsai.net/inside-agy-thought-drift-v3-10-0-catching-silent-coding-agent-drift-locally-1320201eabb8)** — *Towards AI (Medium)* · `Dec 2026`
-- **[How I Built a Production Google Antigravity Plugin](https://pub.towardsai.net/how-i-built-a-production-google-antigravity-plugin-e31f7409c220)** — *Towards AI (Medium)* · `Dec 2026`
-- **[The $300B Search Dilemma: Decoupling Commercial Components from LLM Reasoning in Conversational AI](https://www.towardsdeeplearning.com/the-300b-search-dilemma-decoupling-commercial-components-from-llm-reasoning-in-conversational-ai-e41c3d2d5152)** — *Towards Deep Learning (Medium)* · `Nov 2026`
-- **[The Specialized Frontier: An Inquiry into Gated AI Architectures and the Cooperative Safety Flywheel](https://pub.towardsai.net/the-specialized-frontier-an-inquiry-into-gated-ai-architectures-and-the-cooperative-safety-0f10f1546ad6)** — *Towards AI (Medium)* · `Aug 2026`
+- **[Skill-First Gates: Preventing Multi-Agent Drift in Production GenAI](https://medium.com/towards-artificial-intelligence/skill-first-gates-preventing-multi-agent-drift-in-production-genai-3ab181733059)** — *Towards AI* · `Dec 2026`
+- **[Inside agy-thought-drift (v3.10.0): Catching Silent Coding-Agent Drift Locally](https://pub.towardsai.net/inside-agy-thought-drift-v3-10-0-catching-silent-coding-agent-drift-locally-1320201eabb8)** — *Towards AI* · `Dec 2026`
+- **[How I Built a Production Google Antigravity Plugin](https://pub.towardsai.net/how-i-built-a-production-google-antigravity-plugin-e31f7409c220)** — *Towards AI* · `Dec 2026`
+- **[The $300B Search Dilemma: Decoupling Commercial Components from LLM Reasoning in Conversational AI](https://www.towardsdeeplearning.com/the-300b-search-dilemma-decoupling-commercial-components-from-llm-reasoning-in-conversational-ai-e41c3d2d5152)** — *Towards Deep Learning* · `Nov 2026`
 <!-- WRITING-FEED:END -->
 
 <details>
@@ -193,16 +192,17 @@ Adversarial multi-agent debate benchmark tracking 22 signals across 5 dimensions
 <br/>
 
 <!-- WRITING-ARCHIVE:START -->
-1. **[Claude Model Routing: Stop Scoring "Complexity." Score These Two Things Instead.](https://www.towardsdeeplearning.com/claude-model-routing-stop-scoring-complexity-score-these-two-things-instead-a6505c9053ce)** — *Towards Deep Learning (Medium)* · `Jul 2026`
-2. **[Measuring Behavioral Drift in LLMs: 22 Signals, 5 Dimensions, and the Calcification Effect](https://medium.com/towards-artificial-intelligence/measuring-behavioral-drift-in-llms-22-signals-5-dimensions-and-the-calcification-effect-aeaeb904d096)** — *Towards AI (Medium)* · `May 2026`
-3. **[LangGraph Multi-Agent Architecture: Building a Self-Critiquing AI Debate System](https://pub.towardsai.net/langgraph-multi-agent-architecture-building-a-self-critiquing-ai-debate-system-971a7ad881d9)** — *Towards AI (Medium)* · `May 2026`
-4. **[LLM Drift Explained: Do AI Models Lose Themselves Under Adversarial Pressure?](https://pub.towardsai.net/do-ai-models-lose-themselves-exploring-llm-drift-through-adversarial-debate-a37e0c75012b)** — *Towards AI (Medium)* · `May 2026`
-5. **[The $1.5 Million Difference: Why Benchmarks are Only 10% of the AI Agent Story](https://www.linkedin.com/pulse/15-million-difference-why-benchmarks-only-10-ai-agent-rishav-saigal-ao4jc/)** — *LinkedIn* · `Mar 2026`
-6. **[From Automation to Autonomy: The Evolution of AutoML on Autopilot](https://pub.towardsai.net/from-automation-to-autonomy-the-evolution-of-automl-on-autopilot-7935a75f8035)** — *Towards AI (Medium)* · `Mar 2026`
-7. **[AutoML on Autopilot](https://pub.towardsai.net/automl-on-autopilot-c8939bca8f8f)** — *Towards AI (Medium)* · `Mar 2026`
-8. **[CognitoEDA](https://medium.com/@rishavsaigal/cognitoeda-bcbd3567e6d2)** — *Medium* · `Aug 2025`
-9. **[Beyond Prediction: Generative AI's Probabilistic Future in Time Series](https://medium.com/@rishavsaigal/the-generative-ai-revolution-moving-beyond-what-will-happen-to-what-could-happen-in-time-f820ed5263f1)** — *Medium* · `Jun 2025`
-10. **[Unlocking Time Series with LLMs: A New Era with TimeCAP](https://medium.com/@rishavsaigal/unlocking-time-series-with-llms-99a369f45447)** — *Medium* · `Jun 2025`
+1. **[The Specialized Frontier: An Inquiry into Gated AI Architectures and the Cooperative Safety Flywheel](https://pub.towardsai.net/the-specialized-frontier-an-inquiry-into-gated-ai-architectures-and-the-cooperative-safety-0f10f1546ad6)** — *Towards AI* · `Aug 2026`
+2. **[Claude Model Routing: Stop Scoring "Complexity." Score These Two Things Instead.](https://www.towardsdeeplearning.com/claude-model-routing-stop-scoring-complexity-score-these-two-things-instead-a6505c9053ce)** — *Towards Deep Learning* · `Jul 2026`
+3. **[Measuring Behavioral Drift in LLMs: 22 Signals, 5 Dimensions, and the Calcification Effect](https://medium.com/towards-artificial-intelligence/measuring-behavioral-drift-in-llms-22-signals-5-dimensions-and-the-calcification-effect-aeaeb904d096)** — *Towards AI* · `May 2026`
+4. **[LangGraph Multi-Agent Architecture: Building a Self-Critiquing AI Debate System](https://pub.towardsai.net/langgraph-multi-agent-architecture-building-a-self-critiquing-ai-debate-system-971a7ad881d9)** — *Towards AI* · `May 2026`
+5. **[LLM Drift Explained: Do AI Models Lose Themselves Under Adversarial Pressure?](https://pub.towardsai.net/do-ai-models-lose-themselves-exploring-llm-drift-through-adversarial-debate-a37e0c75012b)** — *Towards AI* · `May 2026`
+6. **[The $1.5 Million Difference: Why Benchmarks are Only 10% of the AI Agent Story](https://www.linkedin.com/pulse/15-million-difference-why-benchmarks-only-10-ai-agent-rishav-saigal-ao4jc/)** — *LinkedIn* · `Mar 2026`
+7. **[From Automation to Autonomy: The Evolution of AutoML on Autopilot](https://pub.towardsai.net/from-automation-to-autonomy-the-evolution-of-automl-on-autopilot-7935a75f8035)** — *Towards AI* · `Mar 2026`
+8. **[AutoML on Autopilot](https://pub.towardsai.net/automl-on-autopilot-c8939bca8f8f)** — *Towards AI* · `Mar 2026`
+9. **[CognitoEDA](https://medium.com/@rishavsaigal/cognitoeda-bcbd3567e6d2)** — *Medium* · `Aug 2025`
+10. **[Beyond Prediction: Generative AI's Probabilistic Future in Time Series](https://medium.com/@rishavsaigal/the-generative-ai-revolution-moving-beyond-what-will-happen-to-what-could-happen-in-time-f820ed5263f1)** — *Medium* · `Jun 2025`
+11. **[Unlocking Time Series with LLMs: A New Era with TimeCAP](https://medium.com/@rishavsaigal/unlocking-time-series-with-llms-99a369f45447)** — *Medium* · `Jun 2025`
 <!-- WRITING-ARCHIVE:END -->
 
 </details>
